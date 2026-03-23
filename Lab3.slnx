@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Task1 leapyear/Task1 leapyear.csproj" />
+  <Project Path="Task2 bisection/Task2 bisection.csproj" />
+  <Project Path="Task3 rectangleintersection/Task3 rectangleintersection.csproj" />
+</Solution>
